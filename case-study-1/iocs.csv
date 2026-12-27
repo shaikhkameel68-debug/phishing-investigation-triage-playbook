@@ -1,0 +1,8 @@
+indicator_type,indicator_value,description,confidence
+email_address,csamz-888636-8748325[@]kkn40hari[.]acssn[.]com[.]ng,Fake sender email pretending to be Amazon,High
+domain,kkn40hari[.]acssn[.]com[.]ng,Sender domain with no SPF/DKIM/DMARC records,High
+file_name,Amazon-alert-TB143CY.pdf,Malicious PDF attachment,High
+md5,137ccec5782e01c331e2fe2ef227d0ee,MD5 hash of the phishing PDF,High
+sha1,3e48e290d96d64f8fca0cf659e28bdb2a234e844,SHA-1 hash of the phishing PDF,High
+sha256,a4ed850661caafd4b9ec1eefc798e315f96bdc2bb5ff12914752ad280082e909,SHA-256 hash flagged 8/61 on VirusTotal (phishing.ahoy),High
+url,hxxps[:]//www[.]linkedin[.]com/slink?code=eahagEKg,Hidden redirect link found inside PDF Object Stream 1,High
